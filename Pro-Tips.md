@@ -46,8 +46,8 @@ All the resources you install with bower are located in a folder called `bower_c
 Less has all these awesome-Less features which eventually are translated to pure CSS. The benefit of using Less is that it allows you to write cleaner code faster. Less is NOT an extension of the CSS functionality, it just adds some convenient language features useful for coding.
 
 **Install and use**  
-To install simply:
+To install simply:  
 `npm install -g less`
 
-To use simply:
+To use simply:  
 `lessc source_less_file.less -o output_css_file.css`
