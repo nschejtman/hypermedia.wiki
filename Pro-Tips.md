@@ -51,3 +51,19 @@ To install simply:
 
 To use simply:  
 `lessc source_less_file.less -o output_css_file.css`
+
+
+***
+**Clean-CSS** is a code minifier. It reduces the size of css files by removing useless spaces, indentations, etc. This makes css files lighter and thus more efficient to send over the internet. However, these are unreadable for the developer, so we must keep the original css file for code maintenance. The output of a css minification is typically a .min.css file. You can also produce some files called _source maps_ which allow to map the minified code to the original source code, but this is not important for now. You can check it out here: [https://www.npmjs.com/package/clean-css](https://www.npmjs.com/package/clean-css)
+
+**Install and use**  
+
+To install simply:  
+`npm install clean-css`
+
+To use simply:  
+`cleancss my_css_file.css`
+
+You can also include the options:  
+`-o name_of_the_output_file.min.css`  
+`--source-map`
