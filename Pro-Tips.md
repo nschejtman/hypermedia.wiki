@@ -67,3 +67,4 @@ To use simply:
 You can also include the options:  
 `-o name_of_the_output_file.min.css`  
 `--source-map`
+
